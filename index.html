@@ -1,0 +1,31 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wordly - Interactive Dictionary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Wordly Dictionary</h1>
+        <p>Expand your vocabulary instantly. Explore definitions, pronunciations, and synonyms around the globe.</p>
+        <form id="search-form" aria-label="Word search form">
+            <input type="text" id="word-input" placeholder="Search for a word..." required aria-label="Enter word">
+            <button type="submit">Search</button>
+        </form>
+    </header>
+
+    <main id="dictionary-container">
+        <section id="word-result" class="hidden"></section>
+        <section id="error-message" class="error hidden"></section>
+    </main>
+
+    <aside id="favorites-section">
+        <h2>Saved Words</h2>
+        <ul id="favorites-list"></ul>
+    </aside>
+
+    <script src="index.js"></script>
+</body>
+</html>
