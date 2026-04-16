@@ -15,7 +15,7 @@ async function fetchWordData(word) {
     errorSection.classList.add('hidden');
 
     try {
-        const response = await fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/<word>`);
+        const response = await fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${word}`);
         if (!response.ok) throw new Error("Word not found. Please try again.");
         
         const data = await response.json();
